@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<title>Konverter Mata Uang Sederhana</title>
+<link rel="stylesheet" href="converter.css" />
+</head>
+<body>
+
+<h1>Konverter Mata Uang Sederhana</h1>
+
+<label>Jumlah:</label><br/>
+<input type="number" id="amount" min="0" step="any" placeholder="Masukkan jumlah" /><br/>
+
+<label>Mata Uang Asal:</label><br/>
+<select id="from-currency">
+  <option value="USD">USD - Dolar Amerika</option>
+  <option value="EUR">EUR - Euro</option>
+  <option value="IDR">IDR - Rupiah Indonesia</option>
+  <option value="JPY">JPY - Yen Jepang</option>
+</select><br/>
+
+<label>Mata Uang Tujuan:</label><br/>
+<select id="to-currency">
+  <option value="USD">USD - Dolar Amerika</option>
+  <option value="EUR">EUR - Euro</option>
+  <option value="IDR">IDR - Rupiah Indonesia</option>
+  <option value="JPY">JPY - Yen Jepang</option>
+</select><br/>
+
+<button id="convert-btn">Konversi</button>
+
+<h3>Hasil:</h3>
+<div id="result">-</div>
+
+<script src="converter.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+body { 
+  font-family: Arial, sans-serif; 
+  padding: 20px; 
+  background:#222; 
+  color:#eee;
+}
+input, button { 
+  padding: 10px; 
+  margin: 5px 0; 
+  font-size: 16px; 
+}
+ul { 
+  list-style: none; 
+  padding-left: 0; 
+}
+li { 
+  padding: 8px; 
+  background: #333; 
+  margin-bottom: 5px; 
+  display: flex; 
+  justify-content: space-between; 
+  align-items: center;
+}
+li.completed span { 
+  text-decoration: line-through; 
+  color: #999; 
+}
+button.delete { 
+  background: #e74c3c; 
+  border: none; 
+  color: white; 
+  cursor: pointer; 
+}
